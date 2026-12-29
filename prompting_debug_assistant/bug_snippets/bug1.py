@@ -1,6 +1,6 @@
 #!/usr/bin/python3
 
-def greet_user(name)
+def greet_user(name):
     message = "Hello, " + name
     print(message)
     return message

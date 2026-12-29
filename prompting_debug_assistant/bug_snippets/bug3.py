@@ -6,7 +6,7 @@ def get_item(items):
 
     print("Getting item from list")
     print("List length:", len(items))
-    return items[3]
+    return items[2]
 
 
 def main():

@@ -6,7 +6,7 @@ def add_numbers(a, b):
 
 
 def main():
-    number1 = "10"
+    number1 = 10
     number2 = 5
 
     print("First number:", number1)

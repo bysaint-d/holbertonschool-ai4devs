@@ -1,5 +1,5 @@
 function multiplyNumbers(a, b) {
-    let result = a / b;
+    let result = a * b;
     return result;
 }
 
