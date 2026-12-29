@@ -1,9 +1,7 @@
 #!/usr/bin/python3
-
 def get_item(items):
-    if len(items) == 0:
+    if len(items) < 3:
         return None
-
     print("Getting item from list")
     print("List length:", len(items))
     return items[2]

@@ -1,39 +1,74 @@
 # Fix Validation Report
 
-## Bug 1 – bug1_fixed.py
-- **Input:** name = "Alex"
-- **Expected Output:** Hello, Alex
-- **Actual Output:** Starting program; Hello, Alex
-- **Test Result:** PASS ✔
-- **Confirmation:** Missing colon fixed successfully.
+## Bug 1
+**Command:** `python3 bug_fixes/bug1_fixed.py`
+**Exit code:** 0
+**Actual terminal output:**
+```text
+Starting program
+Hello, Alex
 
-## Bug 2 – bug2_fixed.js
-- **Input:** number1 = 20, number2 = 5
-- **Expected Output:** Multiplication result: 100
-- **Actual Output:** First number: 20; Second number: 5; Multiplication result: 100.
-- **Test Result:** PASS ✔
-- **Confirmation:** Multiplication operator correction verified by Node.js runtime test.
+```
+**Result:** PASS
 
-## Bug 3 – bug3_fixed.py
-- **Input:** items = [10, 20, 30]
-- **Expected Output:** Selected item: 30
-- **Actual Output:** Selected item: 30
-- **Test Result:** PASS ✔
-- **Confirmation:** Invalid index fixed successfully.
+## Bug 2
+**Command:** `node bug_fixes/bug2_fixed.js`
+**Exit code:** 0
+**Actual terminal output:**
+```text
+First number: 20
+Second number: 5
+Multiplication result: 100
 
-## Bug 4 – bug4_fixed.c
-- **Input:** No input required.
-- **Expected Output:** Numbers 1, 2, 3, 4, 5.
-- **Actual Output:** Numbers 1, 2, 3, 4, 5.
-- **Test Result:** PASS ✔
-- **Confirmation:** Loop condition fixed successfully.
+```
+**Result:** PASS
 
-## Bug 5 – bug5_fixed.py
-- **Input:** number1 = 10, number2 = 5
-- **Expected Output:** Addition result: 15
-- **Actual Output:** Addition result: 15
-- **Test Result:** PASS ✔
-- **Confirmation:** String converted to integer successfully.
+## Bug 3
+**Command:** `python3 bug_fixes/bug3_fixed.py`
+**Exit code:** 0
+**Actual terminal output:**
+```text
+Original list: [10, 20, 30]
+Getting item from list
+List length: 3
+Selected item: 30
 
-## Conclusion
-All five programs passed runtime testing and produced the expected outputs.
+```
+**Result:** PASS
+
+## Bug 4
+**Command:** `bash -c gcc bug_fixes/bug4_fixed.c -o /tmp/bug4 && /tmp/bug4`
+**Exit code:** 0
+**Actual terminal output:**
+```text
+Printing numbers from 1 to 5
+Number: 1
+Number: 2
+Number: 3
+Number: 4
+Number: 5
+Finished printing numbers
+
+```
+**Result:** PASS
+
+## Bug 5
+**Command:** `python3 bug_fixes/bug5_fixed.py`
+**Exit code:** 0
+**Actual terminal output:**
+```text
+First number: 10
+Second number: 5
+Addition result: 15
+
+```
+**Result:** PASS
+
+## Additional Assertion Tests
+- greet_user('John') returns Hello, John: PASS
+- get_item([10, 20, 30]) returns 30: PASS
+- get_item([]) returns None: PASS
+- get_item([10]) returns None: PASS
+- add_numbers(10, 5) returns 15: PASS
+- add_numbers(-2, 2) returns 0: PASS
+- add_numbers(0, 0) returns 0: PASS
