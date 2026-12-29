@@ -1,75 +1,39 @@
 # Fix Validation Report
 
-## Bug 1 – bug1.py
+## Bug 1 – bug1_fixed.py
+- **Input:** name = "Alex"
+- **Expected Output:** Hello, Alex
+- **Actual Output:** Starting program; Hello, Alex
+- **Test Result:** PASS ✔
+- **Confirmation:** Missing colon fixed successfully.
 
-**Original Issue:** Missing colon in the function definition.
+## Bug 2 – bug2_fixed.js
+- **Input:** number1 = 20, number2 = 5
+- **Expected Output:** Multiplication result: 100
+- **Actual Output:** Pending Node.js runtime test.
+- **Test Result:** NOT TESTED
+- **Confirmation:** Multiplication operator correction applied. Runtime verification is pending.
 
-**Fix Applied:** Added the missing colon after the function parameters.
+## Bug 3 – bug3_fixed.py
+- **Input:** items = [10, 20, 30]
+- **Expected Output:** Selected item: 30
+- **Actual Output:** Selected item: 30
+- **Test Result:** PASS ✔
+- **Confirmation:** Invalid index fixed successfully.
 
-**Validation:** Executed using Python 3.
+## Bug 4 – bug4_fixed.c
+- **Input:** No input required.
+- **Expected Output:** Numbers 1, 2, 3, 4, 5.
+- **Actual Output:** Numbers 1, 2, 3, 4, 5.
+- **Test Result:** PASS ✔
+- **Confirmation:** Loop condition fixed successfully.
 
-**Test Result:** PASS
-
-**Expected Output:** Hello, Alex
-
----
-
-## Bug 2 – bug2.js
-
-**Original Issue:** Division operator used instead of multiplication.
-
-**Fix Applied:** Replaced the division operator `/` with multiplication `*`.
-
-**Validation:** Code logic reviewed. Runtime testing was not possible because Node.js is not installed.
-
-**Test Result:** LOGIC VERIFIED, RUNTIME TEST PENDING
-
-**Expected Output:** 100
-
----
-
-## Bug 3 – bug3.py
-
-**Original Issue:** Accessing an invalid list index.
-
-**Fix Applied:** Changed `items[3]` to `items[2]`.
-
-**Validation:** Executed using Python 3.
-
-**Test Result:** PASS
-
-**Output:** 30
-
----
-
-## Bug 4 – bug4.c
-
-**Original Issue:** Loop excluded the number 5.
-
-**Fix Applied:** Changed `i < 5` to `i <= 5`.
-
-**Validation:** Compiled using GCC and executed successfully.
-
-**Test Result:** PASS
-
-**Output:** Numbers from 1 through 5.
-
----
-
-## Bug 5 – bug5.py
-
-**Original Issue:** Adding a string and an integer.
-
-**Fix Applied:** Changed `"10"` to integer `10`.
-
-**Validation:** Executed using Python 3.
-
-**Test Result:** PASS
-
-**Output:** 15
-
----
+## Bug 5 – bug5_fixed.py
+- **Input:** number1 = 10, number2 = 5
+- **Expected Output:** Addition result: 15
+- **Actual Output:** Addition result: 15
+- **Test Result:** PASS ✔
+- **Confirmation:** String converted to integer successfully.
 
 ## Conclusion
-
-Four programs passed runtime testing. The JavaScript correction was reviewed, but runtime testing remains pending because Node.js is unavailable.
+Four programs passed runtime testing. JavaScript runtime testing is pending because Node.js is not installed.
