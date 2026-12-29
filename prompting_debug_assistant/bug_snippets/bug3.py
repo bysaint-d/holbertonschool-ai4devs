@@ -12,7 +12,8 @@ def get_item(items):
 def main():
     numbers = [10, 20, 30]
     print("Original list:", numbers)
-    print(get_item(numbers))
+    result = get_item(numbers)
+    print("Selected item:", result)
 
 
 main()
