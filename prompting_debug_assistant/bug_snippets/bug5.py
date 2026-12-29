@@ -1,5 +1,17 @@
+#!/usr/bin/python3
+
 def add_numbers(a, b):
     result = a + b
     return result
 
-print(add_numbers("10", 5))
+
+def main():
+    number1 = "10"
+    number2 = 5
+
+    print("First number:", number1)
+    print("Second number:", number2)
+    print("Addition result:", add_numbers(number1, number2))
+
+
+main()

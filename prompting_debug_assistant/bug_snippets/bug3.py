@@ -1,5 +1,18 @@
+#!/usr/bin/python3
+
 def get_item(items):
+    if len(items) == 0:
+        return None
+
+    print("Getting item from list")
+    print("List length:", len(items))
     return items[3]
 
-numbers = [10,20,30]    
-print(get_item(numbers))
+
+def main():
+    numbers = [10, 20, 30]
+    print("Original list:", numbers)
+    print(get_item(numbers))
+
+
+main()
