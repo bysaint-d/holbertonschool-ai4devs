@@ -10,9 +10,9 @@
 ## Bug 2 – bug2_fixed.js
 - **Input:** number1 = 20, number2 = 5
 - **Expected Output:** Multiplication result: 100
-- **Actual Output:** Pending Node.js runtime test.
-- **Test Result:** NOT TESTED
-- **Confirmation:** Multiplication operator correction applied. Runtime verification is pending.
+- **Actual Output:** First number: 20; Second number: 5; Multiplication result: 100.
+- **Test Result:** PASS ✔
+- **Confirmation:** Multiplication operator correction verified by Node.js runtime test.
 
 ## Bug 3 – bug3_fixed.py
 - **Input:** items = [10, 20, 30]
@@ -36,4 +36,4 @@
 - **Confirmation:** String converted to integer successfully.
 
 ## Conclusion
-Four programs passed runtime testing. JavaScript runtime testing is pending because Node.js is not installed.
+All five programs passed runtime testing and produced the expected outputs.
